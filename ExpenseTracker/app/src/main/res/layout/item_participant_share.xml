@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="@dimen/spacing_medium"
+    android:paddingHorizontal="@dimen/spacing_small">
+
+    <CheckBox
+        android:id="@+id/checkBoxSelectParticipant"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/spacing_small"
+        android:checked="true" /> <TextView
+    android:id="@+id/textView_participant_name"
+    style="@style/TextAppearance.ExpenseTracker.Body1"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:layout_marginEnd="@dimen/spacing_medium"
+    tools:text="John Doe" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputLayout_share_amount"
+        style="@style/Widget.ExpenseTracker.TextInputLayout.OutlinedBox.Dense"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="@string/share_amount_hint"
+        app:startIconDrawable="@drawable/ic_currency_dollar"
+        android:minWidth="100dp">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/editText_share_amount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:textAlignment="viewEnd"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="25.00" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

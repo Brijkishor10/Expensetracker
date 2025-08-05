@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Advanced Split Options"
+        android:textAppearance="?attr/textAppearanceHeadline6"/>
+
+    <RadioGroup
+        android:id="@+id/rg_advanced_split"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="16dp">
+
+        <RadioButton
+            android:id="@+id/rb_percentage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="By Percentage"/>
+
+        <RadioButton
+            android:id="@+id/rb_shares"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="By Shares"
+            android:checked="true"/>
+
+        <RadioButton
+            android:id="@+id/rb_adjustment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manual Adjustment"/>
+
+        <RadioButton
+            android:id="@+id/rb_settlement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Record Settlement"/>
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/tv_split_help"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Splitting by shares: Enter whole numbers (e.g. 1, 2, 3)"/>
+
+    <Button
+        android:id="@+id/btn_apply_split"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Apply Split Method"/>
+</LinearLayout>

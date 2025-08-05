@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/groupListFragment">
+
+    <fragment
+        android:id="@+id/groupListFragment"
+        android:name="com.example.expensetracker.ui.grouplist.GroupListFragment"
+        android:label="Groups"
+        tools:layout="@layout/fragment_group_list">
+        <action
+            android:id="@+id/action_groupListFragment_to_createGroupFragment"
+            app:destination="@id/createGroupFragment" />
+        <action
+            android:id="@+id/action_groupListFragment_to_groupDetailFragment"
+            app:destination="@id/groupDetailFragment" />
+        <action
+            android:id="@+id/action_groupListFragment_to_expenseListFragment"
+            app:destination="@id/expenseListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/createGroupFragment"
+        android:name="com.example.expensetracker.ui.creategroup.CreateGroupFragment"
+        android:label="Create Group"
+        tools:layout="@layout/fragment_create_group" />
+
+    <fragment
+        android:id="@+id/groupDetailFragment"
+        android:name="com.example.expensetracker.ui.groups.GroupDetailFragment"
+        android:label="Group Details"
+        tools:layout="@layout/fragment_group_detail"
+        tools:ignore="ExtraText">
+        <argument
+            android:name="groupId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_groupDetailFragment_to_addExpenseFragment"
+            app:destination="@id/addExpenseFragment" />
+        <action
+            android:id="@+id/action_groupDetailFragment_to_expenseDetailFragment"
+            app:destination="@id/expenseDetailFragment" />
+        <action
+            android:id="@+id/action_groupDetailFragment_to_balanceFragment"
+            app:destination="@id/balanceFragment" />
+        <action
+            android:id="@+id/action_groupDetailFragment_to_expenseListFragment"
+            app:destination="@id/expenseListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addExpenseFragment"
+        android:name="com.example.expensetracker.ui.addexpense.AddExpenseFragment"
+        android:label="Add Expense"
+        tools:layout="@layout/fragment_add_expense">
+        <argument
+            android:name="description"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="groupId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/expenseDetailFragment"
+        android:name="com.example.expensetracker.ui.expensedetail.ExpenseDetailFragment"
+        android:label="Expense Details"
+        tools:layout="@layout/fragment_expense_detail">
+        <argument
+            android:name="expenseId"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/balanceFragment"
+        android:name="com.example.expensetracker.ui.balance.BalanceFragment"
+        android:label="Balance"
+        tools:layout="@layout/fragment_balance">
+        <argument
+            android:name="groupId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+        <argument
+            android:name="groupName"
+            app:argType="string"
+            android:defaultValue="Group" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/expenseListFragment"
+        android:name="com.example.expensetracker.ui.expenselist.ExpenseListFragment"
+        android:label="Expenses"
+        tools:layout="@layout/fragment_expense_list">
+        <argument
+            android:name="groupId"
+            app:argType="long" />
+        <argument
+            android:name="groupName"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_expenseListFragment_to_expenseDetailFragment"
+            app:destination="@id/expenseDetailFragment" />
+        <action
+            android:id="@+id/action_expenseListFragment_to_addExpenseFragment"
+            app:destination="@id/addExpenseFragment" />
+        <action
+            android:id="@+id/action_expenseListFragment_to_balanceFragment"
+            app:destination="@id/balanceFragment">
+            <argument
+                android:name="groupId"
+                app:argType="long" />
+            <argument
+                android:name="groupName"
+                app:argType="string" />
+        </action>
+    </fragment>
+
+</navigation>

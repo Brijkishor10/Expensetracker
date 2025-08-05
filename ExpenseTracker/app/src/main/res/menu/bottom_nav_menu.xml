@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/expenseListFragment"
+        android:icon="@drawable/ic_expenses"
+        android:title="Expenses" />
+    <item
+        android:id="@+id/groupListFragment"
+        android:icon="@drawable/ic_groups"
+        android:title="Groups" />
+    <item
+        android:id="@+id/balanceFragment"
+        android:icon="@drawable/ic_balance"
+        android:title="Balance" />
+    <item
+        android:id="@+id/userListFragment"
+        android:icon="@drawable/ic_users"
+        android:title="Users" />
+</menu>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_large">
+
+    <TextView
+        style="@style/TextAppearance.ExpenseTracker.Subtitle1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/from_user_label"
+        /> <Spinner
+    android:id="@+id/spinner_from_user"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/spacing_medium"
+    android:spinnerMode="dropdown"
+    android:background="@drawable/spinner_background"
+    android:padding="@dimen/spacing_medium" />
+
+    <TextView
+        style="@style/TextAppearance.ExpenseTracker.Subtitle1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/to_user_label"
+        android:layout_marginTop="@dimen/spacing_large"
+        /> <Spinner
+    android:id="@+id/spinner_to_user"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/spacing_medium"
+    android:spinnerMode="dropdown"
+    android:background="@drawable/spinner_background"
+    android:padding="@dimen/spacing_medium" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputLayout_payment_amount"
+        style="@style/Widget.ExpenseTracker.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_large"
+        android:hint="@string/amount_label"
+        app:startIconDrawable="@drawable/ic_currency_dollar">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/editText_payment_amount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:textColor="?attr/colorOnSurface" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

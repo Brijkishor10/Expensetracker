@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expense Tracker</string>
+
+    <string name="add">Add</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="record">Record</string>
+    <string name="remove">Remove</string>
+    <string name="unknown_user">Unknown User</string>
+    <string name="amount_hint">Amount</string>
+    <string name="enter_valid_amount">Please enter a valid amount (greater than 0).</string>
+    <string name="delete">Delete</string>
+    <string name="debt_summary_text">%1$s owes %2$s %3$s</string>
+
+    <string name="add_new_user">Add New User</string>
+    <string name="hint_user_name">User Name</string>
+    <string name="please_enter_user_name">Please enter a user name.</string>
+    <string name="user_added_toast">User %s added!</string>
+    <string name="no_users_available_add_some">No users available. Please add at least one user first.</string>
+
+    <string name="groups_title">Groups</string>
+    <string name="no_groups_message">No groups found. Start by creating a new group!</string>
+    <string name="add_group_content_description">Add new group</string>
+
+    <string name="add_new_group">Create New Group</string>
+    <string name="group_name_hint">Group Name</string>
+    <string name="add_members_title">Add Members</string>
+    <string name="new_user_name_hint">New User Name</string>
+    <string name="create_group">Create Group</string>
+    <string name="user_already_added">User already added to the group.</string>
+    <string name="please_select_a_user">Please select a user.</string>
+    <string name="group_name_cannot_be_empty">Group name cannot be empty.</string>
+    <string name="group_needs_members">A group needs at least one member.</string>
+    <string name="group_created_toast">Group \'%1$s\' created!</string>
+    <plurals name="number_of_members">
+        <item quantity="one">%d member</item>
+        <item quantity="other">%d members</item>
+    </plurals>
+    <string name="group_members_label">Members: %s</string>
+    <string name="group_not_found">Group not found.</string>
+    <string name="select_members_label">Select Members</string>
+    <string name="add_member_button">Add</string>
+    <string name="selected_members_label">Selected Members</string>
+    <string name="create_group_button">Create Group</string>
+
+
+    <string name="no_expenses_message">No expenses in this group yet. Add one!</string>
+    <string name="add_expense_content_description">Add new expense</string>
+    <string name="settle_up_content_description">Settle up debts</string>
+    <string name="expense_paid_by">Paid by: %1$s</string>
+    <string name="expenses_header">Expenses</string>
+
+
+    <string name="add_new_expense">Add New Expense</string>
+    <string name="expense_category_label">Expense Category</string>
+    <string name="custom_description_hint">Custom Description</string>
+    <string name="expense_description_hint">Expense Description</string>
+    <string name="expense_amount_hint">Amount</string>
+    <string name="paid_by_label">Paid By</string>
+    <string name="split_type_label">Split Type:</string>
+    <string name="split_equal">Equally</string>
+    <string name="split_unequal">Unequally</string>
+    <string name="split_percentage">By Percentage</string>
+    <string name="participant_shares_label">Participant Shares:</string>
+    <string name="share_amount_hint">Share</string>
+    <string name="save_expense">Save Expense</string>
+    <string name="fill_all_fields_and_add_users">Please fill all fields.</string>
+    <string name="expense_added_toast">Expense added successfully!</string>
+    <string name="no_user_selected_to_pay">No user selected to pay. Please add users first.</string>
+    <string name="select_at_least_one_participant">Please select at least one participant.</string>
+    <string name="shares_do_not_sum_to_total">Total shares ($%1$s) do not sum up to total expense ($%2$s). Please adjust.</string>
+    <string name="enter_description">Enter description</string>
+    <string name="expense_added">Expense added</string>
+    <string name="no_group_members_available">No group members available. Add members to the group first.</string>
+
+
+    <string name="expense_details_title">Expense Details</string>
+    <string name="expense_not_found">Expense not found.</string>
+    <string name="expense_description">Description:</string>
+    <string name="expense_amount">Amount:</string>
+    <string name="expense_date">Date:</string>
+    <string name="expense_participants">Participants:</string>
+    <string name="total_expenses">Total Expenses:</string>
+    <string name="delete_expense">Delete Expense</string>
+    <string name="delete_expense_title">Delete Expense?</string>
+    <string name="delete_expense_confirmation">Delete \'%s\'? This cannot be undone.</string>
+    <string name="expense_deleted_toast">Expense deleted</string>
+
+
+    <string name="settle_up_description">Settle Up Debts</string>
+    <string name="settle_up_title">Settle Up</string>
+    <string name="no_debts_yet">No outstanding debts!</string>
+    <string name="record_payment_title">Record a Payment</string>
+    <string name="from_user_label">From User:</string>
+    <string name="to_user_label">To User:</string>
+    <string name="record_payment">Record Payment</string>
+    <string name="group_balances_title">Group Balances</string>
+    <string name="no_debts_message">Everyone is settled up in this group!</string>
+    <string name="need_at_least_two_users_for_settlement">Need at least two users to record a payment.</string>
+    <string name="cannot_pay_self">You cannot pay yourself.</string>
+    <string name="payment_recorded_toast">Payment recorded!</string>
+    <string name="no_debts_to_settle_yet">No debts to settle yet. Everyone is settled up!</string>
+    <string name="amount_label">Amount</string> <string name="description_label">Description</string>
+    <string name="add_user">Add User</string>
+    <string name="no_expenses_yet">No expenses recorded yet. Start by adding one!</string>
+    <string name="sum_of_shares_does_not_match_amount">Sum of individual shares does not match the total amount.</string>
+    <string name="unequal_split_mismatch_error">Total assigned shares do not match the expense amount. Please adjust.</string>
+    <string name="view_group_details">View Group Details</string>
+    <string name="or_add_new_user_title">Or Add a New User:</string> </resources>
+

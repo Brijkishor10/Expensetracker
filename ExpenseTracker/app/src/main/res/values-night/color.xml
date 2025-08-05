@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#EBBCFF</color>        <color name="colorPrimaryDark">#4F378B</color>    <color name="textOnPrimary">#381E72</color>      <color name="colorAccent">#CCC2DC</color>         <color name="textOnSecondary">#332D41</color>     <color name="background">#1C1B1F</color>          <color name="statusBarBackground">#313034</color> <color name="surface">#2A282E</color>             <color name="textPrimary">#E6E1E5</color>         <color name="textSecondary">#CAC4D0</color>       <color name="textHint">#948F99</color>            <color name="error">#FFB4AB</color>                              </resources>

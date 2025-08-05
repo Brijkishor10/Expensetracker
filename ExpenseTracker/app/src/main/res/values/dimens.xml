@@ -1,0 +1,46 @@
+<resources>
+    <!-- Spacing -->
+
+    <dimen name="spacing_extra_large">24dp</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_size_small">12sp</dimen>
+
+    <dimen name="text_size_xxlarge">26sp</dimen>
+
+    <!-- Component Sizes -->
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="card_corner_radius">8dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="fab_size">56dp</dimen>
+
+    <!-- Custom Components -->
+
+    <dimen name="debt_arrow_text_padding">8dp</dimen>
+
+
+
+
+
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_large">18sp</dimen>
+    <dimen name="text_size_xlarge">24sp</dimen>
+    <dimen name="spacing_small">4dp</dimen>
+    <dimen name="spacing_medium">8dp</dimen>
+    <dimen name="spacing_large">16dp</dimen>
+    <dimen name="debt_arrow_height">64dp</dimen> <dimen name="debt_arrow_line_width">2dp</dimen>
+    <dimen name="debt_arrow_head_size">12dp</dimen>
+
+    <dimen name="debt_arrow_line_min_length">40dp</dimen>
+
+
+
+
+
+
+    <dimen name="debt_arrow_view_height">72dp</dimen>
+
+
+
+
+</resources>

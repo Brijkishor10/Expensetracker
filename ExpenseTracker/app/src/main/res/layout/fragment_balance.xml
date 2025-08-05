@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    tools:context=".ui.balance.BalanceFragment">
+
+    <TextView
+        android:id="@+id/textView_balance_title"
+        style="@style/TextAppearance.ExpenseTracker.Headline6"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/settle_up_title"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="@dimen/spacing_large"
+        android:layout_marginBottom="@dimen/spacing_extra_large"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/linearLayout_debt_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="16dp" app:layout_constraintTop_toBottomOf="@+id/textView_balance_title" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/linearLayout_debt_container" app:layout_constraintBottom_toTopOf="@id/button_settle_up"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingHorizontal="@dimen/spacing_large"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/spacing_large">
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/textView_no_debts"
+        style="@style/TextAppearance.ExpenseTracker.Subtitle1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/no_debts_yet"
+        android:gravity="center"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/button_settle_up"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textView_balance_title" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_settle_up"
+        style="@style/Widget.ExpenseTracker.Button.Filled"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/record_payment_title"
+        android:layout_margin="@dimen/spacing_large"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

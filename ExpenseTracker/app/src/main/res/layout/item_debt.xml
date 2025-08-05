@@ -1,0 +1,31 @@
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.ExpenseTracker.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_large">
+
+        <com.example.expensetracker.ui.custom.DebtArrowView
+            android:id="@+id/debtArrowView"
+            style="@style/Widget.ExpenseTracker.DebtArrow"
+            android:background="@color/debtArrowBackground"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/debt_arrow_height" /> <TextView
+        android:id="@+id/textViewDebtSummary"
+        style="@style/TextAppearance.ExpenseTracker.Body1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_large" android:gravity="center"
+        android:textColor="@color/debtArrowAmount"
+        android:textStyle="bold"
+        tools:text="John owes Alice $25.00"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

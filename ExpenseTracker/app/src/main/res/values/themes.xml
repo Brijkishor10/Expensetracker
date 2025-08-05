@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.ExpenseTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/textOnPrimary</item> <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorSecondaryVariant">@color/colorAccent</item>
+        <item name="colorOnSecondary">@color/textOnSecondary</item> <item name="android:statusBarColor">@color/statusBarBackground</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item> <item name="colorOnSurface">@color/textPrimary</item> <item name="colorOnBackground">@color/textPrimary</item> <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/textOnPrimary</item> <item name="android:textAppearance">@style/TextAppearance.ExpenseTracker.Body1</item>
+        <item name="textAppearanceHeadline6">@style/TextAppearance.ExpenseTracker.Headline6</item>
+        <item name="textAppearanceSubtitle1">@style/TextAppearance.ExpenseTracker.Subtitle1</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.ExpenseTracker.Body1</item>
+
+        <item name="materialButtonStyle">@style/Widget.ExpenseTracker.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.ExpenseTracker.Card</item>
+
+        <item name="textInputStyle">@style/Widget.ExpenseTracker.TextInputLayout.OutlinedBox</item>
+
+    </style>
+
+    <style name="TextAppearance.ExpenseTracker" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:textSize">@dimen/text_size_medium</item>
+    </style>
+
+    <style name="TextAppearance.ExpenseTracker.Headline6" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:textSize">@dimen/text_size_xlarge</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.ExpenseTracker.Subtitle1" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textColor">@color/textSecondary</item>
+        <item name="android:textSize">@dimen/text_size_large</item>
+    </style>
+
+    <style name="TextAppearance.ExpenseTracker.Body1" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:textSize">@dimen/text_size_medium</item>
+    </style>
+
+    <style name="TextAppearance.ExpenseTracker.Button" parent="TextAppearance.MaterialComponents.Button">
+        <item name="android:textSize">@dimen/text_size_medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/textOnPrimary</item> </style>
+
+    <style name="Widget.ExpenseTracker.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.ExpenseTracker.Button</item>
+    </style>
+
+    <style name="Widget.ExpenseTracker.Button.Filled" parent="Widget.MaterialComponents.Button">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.ExpenseTracker.Button</item>
+    </style>
+
+    <style name="Widget.ExpenseTracker.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="android:layout_margin">@dimen/spacing_medium</item>
+    </style>
+
+    <style name="Widget.ExpenseTracker.DebtArrow" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/debt_arrow_height</item>
+        <item name="android:padding">@dimen/spacing_medium</item>
+    </style>
+
+    <style name="Widget.ExpenseTracker.TextInputLayout.OutlinedBox" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/colorPrimary</item> <item name="hintTextColor">@color/textSecondary</item> <item name="android:textColorHint">@color/textHint</item> <item name="boxCornerRadiusTopStart">@dimen/card_corner_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/card_corner_radius</item>
+    </style>
+
+    <style name="Widget.ExpenseTracker.TextInputLayout.FilledBox" parent="Widget.MaterialComponents.TextInputLayout.FilledBox">
+    </style>
+
+    <style name="Widget.ExpenseTracker.TextInputLayout.OutlinedBox.Dense" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense">
+        <item name="boxStrokeColor">@color/colorPrimary</item>
+        <item name="hintTextColor">@color/textSecondary</item>
+        <item name="android:textColorHint">@color/textHint</item>
+        <item name="boxCornerRadiusTopStart">@dimen/card_corner_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/card_corner_radius</item>
+    </style>
+
+    <style name="Widget.ExpenseTracker.TextInputLayout.FilledBox.Dense" parent="Widget.MaterialComponents.TextInputLayout.FilledBox.Dense">
+    </style>
+
+    <style name="Theme.ExpenseTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar" tools:ignore="DuplicateDefinition">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/secondary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/success</item>
+        <item name="colorSecondaryVariant">@color/success</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/android_status_bar</item>
+        <item name="android:windowBackground">@color/android_bg</item>
+        <item name="android:textColorPrimary">@color/android_text</item>
+        <item name="android:textColorSecondary">@color/gray</item>
+    </style>
+
+</resources>
